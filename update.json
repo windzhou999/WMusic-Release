@@ -1,10 +1,10 @@
 {
-  "versionCode": 115,
-  "versionName": "1.6.3",
-  "apk": "https://github.com/windzhou999/WMusic-Release/releases/download/v1.6.3/netmusiclite-1.6.3.apk",
-  "mirror": "https://ghfast.top/https://github.com/windzhou999/WMusic-Release/releases/download/v1.6.3/netmusiclite-1.6.3.apk",
-  "sha256": "667ddecff0d0dd25910514e1f81f62f55e3d7ffd04ced5782311d23abfc7550e",
-  "changelog": "修复进入下载「歌单」分组时主线程卡死（ANR）：分组排序每次比较都会重新查下载时间，老索引兜底还要扫文件系统，本地歌几千首时主线程被拖住数秒。现在排序前一次性算好下载时间、下载目录只解析一次、同一首歌的修改时间只查一次，媒体库导入的歌也不再白跑文件探测。本地歌曲较多时进入歌单分组不再卡顿。",
+  "versionCode": 123,
+  "versionName": "1.7.0",
+  "apk": "https://github.com/windzhou999/WMusic-Release/releases/download/v1.7.0/netmusiclite-1.7.0.apk",
+  "mirror": "https://ghfast.top/https://github.com/windzhou999/WMusic-Release/releases/download/v1.7.0/netmusiclite-1.7.0.apk",
+  "sha256": "867fefdd5991648b5c31ccda169db3c43e7221b48c17f8c40a8c1b0f74c06f2d",
+  "changelog": "自 1.6.3 起累计更新，中间版本 1.6.4–1.6.10 均未单独下发。新增八段均衡器、M3E 暂停键圆形/波浪形变、封面模糊强度滑块与低性能设置；流动背景改为零重组、按需运行，调整速度/模糊/运动幅度并修复周期跳变，切歌保留旧底直到新图到库，歌词亮底自动压暗。经典播放器补齐方屏与长方形屏按键适配，歌词统一字号与换行、进度横杠随歌曲进度加粗，评论卡与文字间距优化。修复经典返回空窗/硬切、播放列表定位当前歌、本地栏目与筛选状态保留、歌曲百科裁字。红心接口对齐官方移动端并统一客户端身份，一起听空闲轮询降频。特别鸣谢新增两位。",
   "force": false,
-  "updatedAt": "2026-11-22"
+  "updatedAt": "2026-11-29"
 }

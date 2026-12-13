@@ -1,10 +1,10 @@
 {
-  "versionCode": 129,
-  "versionName": "1.81",
-  "apk": "https://github.com/windzhou999/WMusic-Release/releases/download/v1.81/netmusiclite-1.81.apk",
-  "mirror": "https://ghfast.top/https://github.com/windzhou999/WMusic-Release/releases/download/v1.81/netmusiclite-1.81.apk",
-  "sha256": "fa266a126499f5a3df3877b5245c548af6b65f61520a8913862be50cadb7035a",
-  "changelog": "一起听切歌同步修复（V3）：服务端回显与同歌心跳不再被误判成「对方已换歌」，两端来回拽回消失；确认是旧队列回灌时只纠正一次、重复回灌丢弃；切歌统一按 GOTO 上报并带上切换前歌曲。Horologist 播放器上一首/下一首换成官方原生动效组件，并在启动期预热 Lottie 资产与按键几何，进播放页首帧不再卡。新增：设置 → 表冠适配的「列表灵敏度」50%–200%；「我喜欢」正序/倒序切换（双主题、按账号记住）；经典主题可选「谷歌原生」播放器风格。另优化「我喜欢」进页秒开与列表位置/搜索词跨返回保留，封面与歌词落盘改走应用私有目录并原子替换，均衡器页在小圆表重排防裁切，长标题改跑马灯。",
+  "versionCode": 130,
+  "versionName": "1.82",
+  "apk": "https://github.com/windzhou999/WMusic-Release/releases/download/v1.82/netmusiclite-1.82.apk",
+  "mirror": "https://ghfast.top/https://github.com/windzhou999/WMusic-Release/releases/download/v1.82/netmusiclite-1.82.apk",
+  "sha256": "4825070b653eb9c377ca0b0ed84fb03423930f8fd6372a929b93926ec2606052",
+  "changelog": "1.81 之后未单独下发的本地音乐修复随本版发布。修复本地歌曲重复与封面/歌词丢失：下载的歌同时被系统媒体库扫到时，旧版按「歌名+艺人」合并，既可能留下两条，也可能把下载条目换成媒体库条目，导致以 ncm_<歌曲ID> 落盘的封面与歌词找不到键。现在按文件身份判定——只有本应用下载目录里的 ncm_<id>.flac/m4a/mp3/aac/ogg 才算同一首，并保留下载 ID；其他目录的同名文件不再误合并，各自独立。导入页改为按 uri 过滤已导入项，重复点导入不再刷出条目；导入记录同步落盘并在媒体库重建后按「标题+艺人」自愈失效的 uri。",
   "force": false,
   "updatedAt": "2026-12-13"
 }

@@ -1,10 +1,11 @@
 {
-  "versionCode": 130,
-  "versionName": "1.82",
-  "apk": "https://github.com/windzhou999/WMusic-Release/releases/download/v1.82/netmusiclite-1.82.apk",
-  "mirror": "https://ghfast.top/https://github.com/windzhou999/WMusic-Release/releases/download/v1.82/netmusiclite-1.82.apk",
-  "sha256": "4825070b653eb9c377ca0b0ed84fb03423930f8fd6372a929b93926ec2606052",
-  "changelog": "1.81 之后未单独下发的本地音乐修复随本版发布。修复本地歌曲重复与封面/歌词丢失：下载的歌同时被系统媒体库扫到时，旧版按「歌名+艺人」合并，既可能留下两条，也可能把下载条目换成媒体库条目，导致以 ncm_<歌曲ID> 落盘的封面与歌词找不到键。现在按文件身份判定——只有本应用下载目录里的 ncm_<id>.flac/m4a/mp3/aac/ogg 才算同一首，并保留下载 ID；其他目录的同名文件不再误合并，各自独立。导入页改为按 uri 过滤已导入项，重复点导入不再刷出条目；导入记录同步落盘并在媒体库重建后按「标题+艺人」自愈失效的 uri。",
+  "versionCode": 136,
+  "versionName": "1.9",
+  "minSdk": 25,
+  "apk": "https://github.com/windzhou999/WMusic-Release/releases/download/v1.9/netmusiclite-1.9.apk",
+  "mirror": "https://ghfast.top/https://github.com/windzhou999/WMusic-Release/releases/download/v1.9/netmusiclite-1.9.apk",
+  "sha256": "cc10d6c6bbea1206631a07ba3a0f928764b686c752c6c30f4ee8a7e3c8b9a4a3",
+  "changelog": "寒假前最后一版\n网易云、酷狗双音源，首次登录可选，账号中心可切换。新增历史日推、长按播放键调进度和低性能模式。优化主页卡片、歌词同步和小米手表回前台时的画面刷新。表冠灵敏度上限提高至 400%，临时缓存达到 5 MB 自动清理。最低支持 Android 7.1。",
   "force": false,
-  "updatedAt": "2026-12-13"
+  "updatedAt": "2026-12-19"
 }

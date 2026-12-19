@@ -1,11 +1,11 @@
 {
-  "versionCode": 136,
-  "versionName": "1.9",
+  "versionCode": 137,
+  "versionName": "1.91",
   "minSdk": 25,
-  "apk": "https://github.com/windzhou999/WMusic-Release/releases/download/v1.9/netmusiclite-1.9.apk",
-  "mirror": "https://ghfast.top/https://github.com/windzhou999/WMusic-Release/releases/download/v1.9/netmusiclite-1.9.apk",
-  "sha256": "cc10d6c6bbea1206631a07ba3a0f928764b686c752c6c30f4ee8a7e3c8b9a4a3",
-  "changelog": "寒假前最后一版\n网易云、酷狗双音源，首次登录可选，账号中心可切换。新增历史日推、长按播放键调进度和低性能模式。优化主页卡片、歌词同步和小米手表回前台时的画面刷新。表冠灵敏度上限提高至 400%，临时缓存达到 5 MB 自动清理。最低支持 Android 7.1。",
+  "apk": "https://github.com/windzhou999/WMusic-Release/releases/download/v1.91/netmusiclite-1.91.apk",
+  "mirror": "https://ghfast.top/https://github.com/windzhou999/WMusic-Release/releases/download/v1.91/netmusiclite-1.91.apk",
+  "sha256": "1e75d255fa4c02afea993a05daa8ba30b68e0297cb31d36e6df5730a3b4b5c66",
+  "changelog": "修复酷狗音源歌曲无法下载的问题。",
   "force": false,
-  "updatedAt": "2026-12-19"
+  "updatedAt": "2026-12-20"
 }

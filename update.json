@@ -1,11 +1,11 @@
 {
-  "versionCode": 137,
-  "versionName": "1.91",
+  "versionCode": 138,
+  "versionName": "1.92",
   "minSdk": 25,
-  "apk": "https://github.com/windzhou999/WMusic-Release/releases/download/v1.91/netmusiclite-1.91.apk",
-  "mirror": "https://ghfast.top/https://github.com/windzhou999/WMusic-Release/releases/download/v1.91/netmusiclite-1.91.apk",
-  "sha256": "1e75d255fa4c02afea993a05daa8ba30b68e0297cb31d36e6df5730a3b4b5c66",
-  "changelog": "修复酷狗音源歌曲无法下载的问题。",
+  "apk": "https://github.com/windzhou999/WMusic-Release/releases/download/v1.92/netmusiclite-1.92.apk",
+  "mirror": "https://ghfast.top/https://github.com/windzhou999/WMusic-Release/releases/download/v1.92/netmusiclite-1.92.apk",
+  "sha256": "c33096921c6a06f6a20b91d0ddce8ba89d77e2c24013b9cdbfcf5774b5cd1f1d",
+  "changelog": "酷狗主页新增推荐歌单、相似歌单、每日推荐、风格推荐、新歌推荐等栏目，私人 FM / 猜你喜欢改为逐批续拉；修复部分网易云歌曲歌词异常时只显示一行的问题。",
   "force": false,
   "updatedAt": "2026-12-20"
 }

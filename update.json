@@ -1,11 +1,11 @@
 {
-  "versionCode": 139,
-  "versionName": "1.93",
+  "versionCode": 141,
+  "versionName": "1.94",
   "minSdk": 25,
-  "apk": "https://github.com/windzhou999/WMusic-Release/releases/download/v1.93/netmusiclite-1.93.apk",
-  "mirror": "https://ghfast.top/https://github.com/windzhou999/WMusic-Release/releases/download/v1.93/netmusiclite-1.93.apk",
-  "sha256": "89b39a344262f8af14c143096f271418433cbc3b6b7aac58ce9c0dfe20e9b72b",
-  "changelog": "接入 cnwearoverlay 非小米表冠震动主通道（OPPO/华为优先）并保留小米原逻辑与自研惯性兜底；新增悬浮窗歌词与歌词翻译开关，修复 m3e 主页表冠震动丢失、翻译重影、随机播放跳序及「我喜欢」排序与同步问题。",
+  "apk": "https://github.com/windzhou999/WMusic-Release/releases/download/v1.94/netmusiclite-1.94.apk",
+  "mirror": "https://ghfast.top/https://github.com/windzhou999/WMusic-Release/releases/download/v1.94/netmusiclite-1.94.apk",
+  "sha256": "84328d2d7f5cf606cd5d8b40d91da17a42051bdda6b8489ba8ae1fdd7d23cff8",
+  "changelog": "改进一起听房间成员刷新、手机切歌与进度同步，减少重复的播放列表变更提示。调整 Material 3 Expressive 邀请页好友卡片布局。歌单收藏与取消收藏增加防重复提交和结果确认。",
   "force": false,
-  "updatedAt": "2026-12-25"
+  "updatedAt": "2026-12-31"
 }
